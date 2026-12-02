@@ -1,2 +1,8 @@
 # rearview-mirror
-Stream webcam on bottom-left corner. (Windows 11)
+
+Requirements:
+- MSVC v143
+- Windows 11 SDK 10.0
+- Media Foundation
+
+Run Build.bat to build.
